@@ -1,3 +1,5 @@
+<img src="docs/assets/hdri-studio-icon.svg" alt="HDRI Studio icon" width="104" height="104" align="right">
+
 # HDRI Studio
 
 **Browse your HDRI library, light the scene, and compose the camera background from one Blender sidebar.**
